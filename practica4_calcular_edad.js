@@ -1,17 +1,19 @@
 /*
-Práctica 4: Conversor de Temperatura
-Objetivo: Convertir grados Celsius a Fahrenheit.
+Práctica 4: Cálculo de Edad
+Objetivo: Calcular la edad de una persona usando el año actual y el año de nacimiento.
 */
 
 // Muestra el título de la práctica
 console.log("Práctica 4: Cálculo de Edad");
 
-// Solicita la temperatura en grados Celsius
-let celsius = parseInt(prompt("Ingrese temperatura en Celsius"));
+// Solicita el año actual al usuario y lo convierte a número entero
+let actual = parseInt(prompt("Año actual"));
 
-// Convierte la temperatura de Celsius a Fahrenheit
-let fahrenheit = (celsius * 9 / 5) + 32;
+// Solicita el año de nacimiento al usuario y lo convierte a número entero
+let nacimiento = parseInt(prompt("Año de nacimiento"));
 
-// Muestra los resultados en la consola
-console.log("Celsius: " + celsius);
-console.log("Fahrenheit: " + fahrenheit);
+// Calcula la edad restando el año de nacimiento al año actual
+let edad = actual - nacimiento;
+
+// Muestra el resultado de la edad en la consola
+console.log("Edad: " + edad);
